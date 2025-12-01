@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+
+## ENV --------------------------------
+V=6.10.0
+QT=${HOME}/Qt/${V}/gcc_64
+## ------------------------------------
+
+## TOOLS ------------------------------
+QMAKE=${QT}/bin/qmake
+## ------------------------------------
+
+PKG_CONFIG_PATH=/usr/lib/x86_64-linux-gnu/pkgconfig \
+    ${QMAKE} *.pro
+
+exit 0
